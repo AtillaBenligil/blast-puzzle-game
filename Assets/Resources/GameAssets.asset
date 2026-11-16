@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f895a9439a85e143ae1db957e1ffccc, type: 3}
+  m_Name: GameAssets
+  m_EditorClassIdentifier: Assembly-CSharp::DreamCase.GameAssets
+  cubes:
+  - color: 0
+    normal: {fileID: 21300000, guid: ab22cb5520839654798e9201a5240747, type: 3}
+    rocketHint: {fileID: 21300000, guid: 1fe387e4620cef94dad4d78410b116ea, type: 3}
+    tntHint: {fileID: 21300000, guid: ff8acf25276678c43a3e4374856ac925, type: 3}
+    particle: {fileID: 21300000, guid: 745164968703c314294ee5f315f1e53b, type: 3}
+  - color: 1
+    normal: {fileID: 21300000, guid: a81321603153d204795742c34217c197, type: 3}
+    rocketHint: {fileID: 21300000, guid: ca63ddcb466d06d42ad16b33380e6ebc, type: 3}
+    tntHint: {fileID: 21300000, guid: d95d1aef460957542ad1bf8f832c934a, type: 3}
+    particle: {fileID: 21300000, guid: 530afd7c949544741a6b28c7d3af6b75, type: 3}
+  - color: 2
+    normal: {fileID: 21300000, guid: f0ce8edb1b578d74c910c4e351a8572e, type: 3}
+    rocketHint: {fileID: 21300000, guid: 27b44701b10d8cd4e9f89ac7e3f494f9, type: 3}
+    tntHint: {fileID: 21300000, guid: 5f9fa19b9ddfa5f4e97dfae0fffb796e, type: 3}
+    particle: {fileID: 21300000, guid: 0ad892417cc7e284baf09fde7a964a8d, type: 3}
+  - color: 3
+    normal: {fileID: 21300000, guid: fc18666e7d41eee4aabc02103d63cc9e, type: 3}
+    rocketHint: {fileID: 21300000, guid: d43da8abba24bff4cbc5a81cd086dc26, type: 3}
+    tntHint: {fileID: 21300000, guid: 533ce1445928dfe4d9b24f29137065eb, type: 3}
+    particle: {fileID: 21300000, guid: a5584307eee2bb040b5459ffe1e8c812, type: 3}
+  rocketHorizontal: {fileID: 21300000, guid: 6021bf1c3e940b946aa4c119d78e5de3, type: 3}
+  rocketVertical: {fileID: 21300000, guid: a7ffd634b0e41ff429bc4849a2416ef0, type: 3}
+  rocketPartLeft: {fileID: 21300000, guid: 70f67f610693b1b4c94af7f67edac3f9, type: 3}
+  rocketPartRight: {fileID: 21300000, guid: e7adcb8f903a4574988080d84bd8066b, type: 3}
+  rocketPartTop: {fileID: 21300000, guid: 1cbe56a6ecc28d1448846845db17e238, type: 3}
+  rocketPartBottom: {fileID: 21300000, guid: 3413c7211a5a4d648a141b35c6d58ee9, type: 3}
+  rocketStar: {fileID: 21300000, guid: 86b2ac98d6483694b8badddbbccc4937, type: 3}
+  rocketSmoke: {fileID: 21300000, guid: 1bdb9ef872563674b8435058e6648b7d, type: 3}
+  tnt: {fileID: 21300000, guid: 32ef3179fd76a2f4491ff410c3d35694, type: 3}
+  tntParticles:
+  - {fileID: 21300000, guid: 7c0d0aba50422bc40a5315a2446047a4, type: 3}
+  - {fileID: 21300000, guid: 1ddfcb5a45a400642acd80d93222b8b3, type: 3}
+  vaseFull: {fileID: 21300000, guid: cbdf97dfb7a46e549880cc9c8f3b32ac, type: 3}
+  vaseDamaged: {fileID: 21300000, guid: c0d6ea2e64392354880447f21ea81021, type: 3}
+  vaseParticles:
+  - {fileID: 21300000, guid: cd73569d2bff22e42bffd1575bd0e157, type: 3}
+  - {fileID: 21300000, guid: 23d23578ae1902943b1173352b2ba634, type: 3}
+  - {fileID: 21300000, guid: 17b2f9e7318a24c45b5d5b77cdb2d3af, type: 3}
+  stone: {fileID: 21300000, guid: a3a7cbea462bc354b8e55ea39285e838, type: 3}
+  stoneParticles:
+  - {fileID: 21300000, guid: ab3ac91a0d612ce4dbd71ad9318956a2, type: 3}
+  - {fileID: 21300000, guid: 043234f7966ac134385bad128b43721b, type: 3}
+  - {fileID: 21300000, guid: 755feb2b176fc324f80e7c2d8e5c3943, type: 3}
+  chaliceBoxBase: {fileID: 21300000, guid: fc5726b262537974981235e90ed356cc, type: 3}
+  chaliceBoxDoors: {fileID: 21300000, guid: bf291506f725b244fb77efaa9e67e4f2, type: 3}
+  chalice: {fileID: 21300000, guid: 73bcb480d8940274d8b9a28ca6dfd37e, type: 3}
+  chaliceDoorParticles:
+  - {fileID: 21300000, guid: 8eb4f89c6cb868c49a3a3948360ba46a, type: 3}
+  - {fileID: 21300000, guid: 47cbc8ff37dc67244a981c1fe37188e6, type: 3}
+  - {fileID: 21300000, guid: 8060dfd8425f1bb45a4cb15c0f019ecd, type: 3}
+  - {fileID: 21300000, guid: c9bff693ed07a5d49b7441cbd1e62aa5, type: 3}
+  - {fileID: 21300000, guid: a32c548aad7bcb84abacfd7a225a1140, type: 3}
+  - {fileID: 21300000, guid: 7fefd7fde9df9eb4d8a5529de4799521, type: 3}
+  - {fileID: 21300000, guid: bed5fc5ef9c22644982d1053cb8b7683, type: 3}
+  - {fileID: 21300000, guid: 9e855a8111655cb4498a671f72bb8792, type: 3}
+  - {fileID: 21300000, guid: 3eb6de3e6b2659743be6beeb58c19062, type: 3}
+  - {fileID: 21300000, guid: 2069ab67367404749b62405955d13a15, type: 3}
+  chaliceBaseParticles:
+  - {fileID: 21300000, guid: e22bfec70a46c0846a216ff8d2767a28, type: 3}
+  - {fileID: 21300000, guid: 7bf7836787b38b74c8e04d406fe5e13f, type: 3}
+  - {fileID: 21300000, guid: 70545e38d38d8d049a6b1e68a0ac6228, type: 3}
+  - {fileID: 21300000, guid: cd1d7ee8e5a7d7f4ba094de6a0d81e01, type: 3}
+  - {fileID: 21300000, guid: 0f1158737d59bd2418521d90f27910c9, type: 3}
